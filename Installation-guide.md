@@ -13,5 +13,6 @@ To install our project and run it follow these steps:
 > - Copy and paste the .env.example content in the last created file
 > - Modify the personal data (database port, server port, and others)
 5. Run in the terminal the following command `php artisan key:generate`
-5. Run in the terminal the following command `php artisan migrate`
+6. Run in the terminal the following command `php artisan migrate`
 
+Finally to run the app, run the following command `php artisan serve`
