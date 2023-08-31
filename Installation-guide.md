@@ -15,4 +15,4 @@ To install our project and run it follow these steps:
 5. Run in the terminal the following command `php artisan key:generate`
 6. Run in the terminal the following command `php artisan migrate`
 
-Finally to run the app, run the following command `php artisan serve`
+Finally to run the app, run in the terminal the following command `php artisan serve`
