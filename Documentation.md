@@ -2,7 +2,7 @@
 
 ![LogoMiguapaPerros-removebg-preview](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/b8de3306-de2c-4de0-b722-225d62cbc8f0)
 
-We are Miguapa...
+We are Miguapa. Three guys that love to create incredible solutions, having a particular look
 
 # 2. The Proyect
 
