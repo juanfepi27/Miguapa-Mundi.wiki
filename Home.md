@@ -1,11 +1,12 @@
 # Miguapa Mundi
-This project is...
+This project is a web store that simulates the purchase and selling of countries. The platform will allow users to participate in an interactive experience where they can buy countries, make offers, manage the countries they own, interact with global events and customize their experience by creating alliances and designing flags for their countries.
 
 ## Index
 
-1. [Documentation](...)
-2. [Programming styles' guide](...)
-3. [Programming rules](...)
+1. [Documentation](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Documentation)
+2. [Installation guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Installation-guide)
+2. [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-stiles'-guide)
+3. [Programming rules](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-rules)
 
 ## Authors
 - Maria Paula Ayala Lizarazo
