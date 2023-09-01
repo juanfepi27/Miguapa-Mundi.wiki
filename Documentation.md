@@ -36,7 +36,7 @@ The project involves the collaboration of two main roles:
 - **Architect**: One responsible for designing the overall project structure, software architecture and making key technical decisions.
 - **Developers**: Two developers who will be responsible for the implementation of the different functionalities and components of the platform.
 
-##Benefits of the proposal
+## Benefits of the proposal
 
 - **Education and entertainment**: The project offers a unique combination of entertainment and education, as users will learn about geography, fictitious economy and international relations while having fun.
 - **Interactive experience**: Users will be able to immerse themselves in an interactive environment where they will make strategic decisions and see the impact in real time.
