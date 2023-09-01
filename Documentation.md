@@ -2,7 +2,7 @@
 
 ![LogoMiguapaPerros-removebg-preview](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/b8de3306-de2c-4de0-b722-225d62cbc8f0)
 
-We are Miguapa. Three guys that love to create incredible solutions, having a particular look
+We are Miguapa. Three guys who love to create amazing solutions, having a particular look for a functional and pleasant approach for end users, without neglecting the needs of customers. We are three systems engineers passionate about showing technology as man's best friend, that together we help you to transform and make your life easier every day.
 
 # 2. The Proyect
 
