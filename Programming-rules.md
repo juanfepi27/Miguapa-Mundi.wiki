@@ -14,7 +14,7 @@ The purpose of this manual is to keep a unique way to code, following good pract
 
 ## 2. Views:
 1. Views will be located at `miguapa-mundi\resources\views` and you must create a folder for each great component or section of the web application.
-2. The way to name the views will be using camel case, following the struture `<descriptive name>.blade.html`, for example: `index.blade.html`.
+2. The way to name the views will be using camel case, following the struture `<descriptiveName>.blade.php`, for example: `index.blade.php`.
 3. The way to access to attributes of model's instances is mandatory through the getters.
 4. When you reference some route in _href_ attributes, use the notation `{{ route(' nameRoute ') }}`.
 5. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
