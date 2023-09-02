@@ -4,7 +4,7 @@ The purpose of this manual is to keep a unique way to code, following good pract
 
 ## 1. Controllers:
 1. Controllers will be located at `miguapa-mundi\app\Http\Controllers`.
-2. The way to name the controllers will be using pascal case, following the struture `<descriptive name>Controller`, for example: `HomeController` (The same name for the php file).  
+2. The way to name the controllers will be using pascal case, following the struture `<descriptiveName>Controller`, for example: `HomeController` (The same name for the php file). Where descriptiveName must be in singular.
 3. The way to name the methods for the controller will be using camel case. 
 4. It is mandatory to asign the type of return and the type of the parameters of each method of the controller.
 5. Controllers must not have any kind of reusable logic, like validations.
