@@ -25,11 +25,14 @@ The purpose of this manual is to keep a unique way to code, following good pract
 3. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
 
 ## 4. Migrations:
-1. Migrations will be located at `miguapa-mundi\database\migrations` and will be created after running in terminal the comand `php artisan make:migration create_<naneTable>_table`.
-2. The way to name "nameTable" is using snake case, and using the name in plural
+1. Migrations will be located at `miguapa-mundi\database\migrations` and will be created after running in terminal the comand `php artisan make:migration create_<nameTable>_table`.
+2. The way to name "nameTable" is using snake case, and using the name in plural.
+3. Here you add the attributes according to the class diagram that you can find in the [Documentation](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Documentation).
 
 ## 5. Models:
-...
+1. Models will be located at `miguapa-mundi\app\Models` and will be created after running in terminal the comand `php artisan make:model <nameModel>`.
+2. The way to name "nameModel" is using pascal case, and using the name in singular.
+3. It is mandatory to add a set of comments before the 
 
 ## 6. Git/Github:
 ...
