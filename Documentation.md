@@ -44,4 +44,8 @@ The project involves the collaboration of two main roles:
 
 # 3. Class diagram
 
+![clases_proyecto drawio](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/dba46ac0-412d-48ae-b03d-90ab9b3f1c13)
+
+o puedes acceder desde el siguiente [Link](https://drive.google.com/file/d/1IzlGRqRUrnZXN1p7idgCwHNPj5fbW8u6/view?usp=sharing)
+
 # 4. Architecture diagram
