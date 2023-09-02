@@ -28,11 +28,23 @@ The purpose of this manual is to keep a unique way to code, following good pract
 1. Migrations will be located at `miguapa-mundi\database\migrations` and will be created after running in terminal the comand `php artisan make:migration create_<nameTable>_table`.
 2. The way to name "nameTable" is using snake case, and using the name in plural.
 3. Here you add the attributes according to the class diagram that you can find in the [Documentation](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Documentation).
+4. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
 
 ## 5. Models:
 1. Models will be located at `miguapa-mundi\app\Models` and will be created after running in terminal the comand `php artisan make:model <nameModel>`.
 2. The way to name "nameModel" is using pascal case, and using the name in singular.
-3. It is mandatory to add a set of comments before the 
+3. It is mandatory to add a set of comments specifying the attributes before the creation of getters and setters, to have an easy access to the attributes of that table.
+4. The way to name the methods for the model will be using camel case. 
+5. It is mandatory to asign the type of return and the type of the parameters of each method of the model.
+6. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
+
+- IMPORTANT: if you are not going to use the Factory you can delete it and its importation
 
 ## 6. Git/Github:
-...
+1. Make commits as small as functional.
+2. Every commit will have the following structure: `<commiType>:<briefDescription>`, where the different types are:
+  - **feature**: new functionality in the app.
+  - **update**: modify an already created functionality.
+  - **bug**: a problem that appears while you where modifying an already created functionalty.
+  - **fix**: solving a bug. It must have the same name than the bug.
+  - **other**: any other modification that it is not considered before. For example: documentation or code style fix.
