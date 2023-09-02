@@ -49,3 +49,6 @@ The purpose of this manual is to keep a unique way to code, following good pract
   - **fix**: solving a bug. It must have the same name than the bug.
   - **other**: any other modification that it is not considered before. For example: documentation or code style fix.
 
+- IMPORTANT: if you have problems naming your commits or you consider you can join some of them here are 2 useful videos:
+  - [Rename your commits](https://youtu.be/xpTQ80GtGkE?si=l5Fg0sDOwYPjVpqp)
+  - [Mix your commits](https://youtu.be/S_mY7k7LPv8?si=i15qQpsC700QJvUA)
