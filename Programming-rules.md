@@ -1,18 +1,30 @@
 # Why do we have rules
 
+The purpose of this manual is to keep a unique way to code, following good practices and obeying to the designed architechture. These are the rules for:
+
+## 1. Controllers:
+1. Controllers will be located at `miguapa-mundi\app\Http\Controllers`.
+2. The way to name the controllers will be using pascal case, following the struture `<descriptive name>Controller`, for example: `HomeController` (The same name for the php file).  
+3. The way to name the methods for the controller will be using camel case. 
+4. It is mandatory to asign the type of return and the type of the parameters of each method of the controller.
+5. Controllers must not have any kind of reusable logic, like validations.
+6. We will use a variable `$viewData`, a key=>value array that stores the context for the blade view, in case that we return a `View`.
+7. Avoid to render the same view for different controllers, redirect to the route that renders the view in those cases.
+8. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
+
+## 2. Views:
+1. Views will be located at `miguapa-mundi\resources\views` and you must create a folder for each great component or section of the web application.
+2. The way to name the views will be using camel case, following the struture `<descriptive name>.blade.html`, for example: `index.blade.html`.
+3. The way we access to attributes of model's instances is mandatory through the getters.
+
+## 3. Routes:
 ...
 
-## 1. Controllers' rules:
+## 4. Migrations:
 ...
 
-## 2. Views' rules:
+## 5. Models:
 ...
 
-## 3. Models' rules:
-...
-
-## 4. Routes' rules:
-...
-
-## 5. Others' rules:
+## 6. Git/Github:
 ...
