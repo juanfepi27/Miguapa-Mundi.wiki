@@ -2,6 +2,12 @@
 
 The purpose of this manual is to keep a unique way to code, following good practices and obeying to the designed architechture. These are the rules for:
 
+## 1. Glossary of terms:
+- Guest: person who access the application whithout log in.
+- User: person who access the application after log in.
+- Moderator: user that is member of an alliance who is able to accept new members, kick out other members, appoint other member as moderator or withdraw this role to other member(except for the founder).
+- Administrator: super user who is able to make CRUDs from the admin panel, and the user who owns the countries that no one has bought or that have been lifted.
+
 ## 1. Controllers:
 1. Controllers will be located at `miguapa-mundi\app\Http\Controllers`.
 2. The way to name the controllers will be using pascal case, following the struture `<descriptiveName>Controller`, for example: `HomeController` (The same name for the php file). Where descriptiveName must be in singular.
