@@ -1,12 +1,14 @@
 # Why do we have rules
 
-The purpose of this manual is to keep a unique way to code, following good practices and obeying to the designed architechture. These are the rules for:
+The purpose of this manual is to keep a unique way to code, following good practices and obeying to the designed architechture. 
 
-## 1. Glossary of terms:
+Glossary of terms:
 - Guest: person who access the application whithout log in.
 - User: person who access the application after log in.
 - Moderator: user that is member of an alliance who is able to accept new members, kick out other members, appoint other member as moderator or withdraw this role to other member(except for the founder).
 - Administrator: super user who is able to make CRUDs from the admin panel, and the user who owns the countries that no one has bought or that have been lifted.
+
+we have rules for:
 
 ## 1. Controllers:
 1. Controllers will be located at `miguapa-mundi\app\Http\Controllers`.
