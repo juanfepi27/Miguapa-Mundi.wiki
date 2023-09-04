@@ -2,7 +2,7 @@
 
 The purpose of this manual is to keep a unique way to code, following good practices and obeying to the designed architechture. 
 
-Glossary of terms:
+### Glossary of terms:
 - Guest: person who access the application whithout log in.
 - User: person who access the application after log in.
 - Moderator: user that is member of an alliance who is able to accept new members, kick out other members, appoint other member as moderator or withdraw this role to other member(except for the founder).
