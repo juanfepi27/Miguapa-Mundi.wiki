@@ -33,8 +33,8 @@ we have rules for:
 3. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
 
 ## 4. Migrations:
-1. Migrations will be located at `miguapa-mundi\database\migrations` and will be created after running in terminal the comand `php artisan make:migration create_<tableName>_table`.
-2. The way to name "tableName" is using snake case, and using the name in plural.
+1. Migrations will be located at `miguapa-mundi\database\migrations` and will be created after running in terminal the comand `php artisan make:migration create_<table_name>_table`.
+2. The way to name "table_name" is using snake case, and using the name in plural.
 3. Here you add the attributes according to the class diagram that you can find in the [Documentation](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Documentation).
 4. Don't mix indentation, spacing or localization of delimeters (parenthesis or brackets). Follow the [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide).
 
