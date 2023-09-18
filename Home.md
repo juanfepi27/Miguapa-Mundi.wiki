@@ -7,6 +7,8 @@ This project is a web store that simulates the purchase and selling of countries
 2. [Installation guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Installation-guide)
 3. [Programming styles' guide](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-styles'-guide)
 4. [Programming rules](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Programming-rules)
+5. [Programming rules](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Interesting-Functionalities)
+6. [Programming rules](https://github.com/juanfepi27/Miguapa-Mundi/wiki/Screenshots)
 
 ## Authors
 - Maria Paula Ayala Lizarazo
