@@ -52,8 +52,8 @@ or you can access through the following [Link](https://drive.google.com/file/d/1
 
 General diagram
 
-![original-A8A737D3-DAB2-4487-9285-0F9FBBF4ABF2](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/c0516e60-ae20-4f8b-8fc8-44417a3fc78b)
+![Image](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/39fe0c74-317f-4ae9-a16e-c6df5013781a)
 
 Specific diagram
 
-![original-082D8BC0-4027-4EFF-8BD5-663601FAC01C](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/fc2d3c89-d67c-4372-b59f-f5ad5c72de7a)
+![IMG_1119](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/2f6115f8-1e93-4ef7-843b-681c605dbce2)
