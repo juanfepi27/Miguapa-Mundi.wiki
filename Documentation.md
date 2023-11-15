@@ -4,7 +4,7 @@
 
 We are Miguapa. Three guys who love to create amazing solutions, having a particular look for a functional and pleasant approach for end users, without neglecting the needs of customers. We are three systems engineers passionate about showing technology as man's best friend, that together we help you to transform and make your life easier every day.
 
-# 2. The Proyect
+# 2. The Project
 
 <img src="https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/e5a4d3a5-ada3-4bfd-9d9e-062abb3b64a6" style="float:right;">
 
@@ -57,3 +57,8 @@ General diagram
 Specific diagram
 
 ![IMG_1119](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038450/2f6115f8-1e93-4ef7-843b-681c605dbce2)
+
+Updated diagram
+
+![image](https://github.com/juanfepi27/Miguapa-Mundi/assets/85038378/4444aa26-57ec-4307-99d2-f1ef67af3830)
+
